@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Guidance</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Career Guidance Questionnaire</h1>
+    <form action="/predict" method="POST">
+      <label>1. Which excites you the most?</label>
+      <select name="interest" required>
+        <option value="software">Building apps & software</option>
+        <option value="data">Analyzing data & patterns</option>
+        <option value="security">Protecting systems (cybersecurity)</option>
+        <option value="ai">AI/ML & research</option>
+        <option value="cloud">Cloud systems & networks</option>
+      </select>
+
+      <label>2. What are your strongest skills?</label>
+      <select name="skill" required>
+        <option value="programming">Programming</option>
+        <option value="maths">Mathematics/Statistics</option>
+        <option value="networking">Networking/System knowledge</option>
+        <option value="design">UI/UX & Creativity</option>
+      </select>
+
+      <label>3. What is your career goal?</label>
+      <select name="goal" required>
+        <option value="products">Work on real-world products</option>
+        <option value="research">Do research & innovation</option>
+        <option value="management">Manage systems & operations</option>
+      </select>
+
+      <button type="submit">Get Recommendations</button>
+    </form>
+  </div>
+</body>
+</html>
